@@ -1,0 +1,14 @@
+C:\Users\Atharva\OneDrive\Documents\Dot-net\Projects\Banking_System\bin\Debug\net9.0\Banking_System.exe
+C:\Users\Atharva\OneDrive\Documents\Dot-net\Projects\Banking_System\bin\Debug\net9.0\Banking_System.deps.json
+C:\Users\Atharva\OneDrive\Documents\Dot-net\Projects\Banking_System\bin\Debug\net9.0\Banking_System.runtimeconfig.json
+C:\Users\Atharva\OneDrive\Documents\Dot-net\Projects\Banking_System\bin\Debug\net9.0\Banking_System.dll
+C:\Users\Atharva\OneDrive\Documents\Dot-net\Projects\Banking_System\bin\Debug\net9.0\Banking_System.pdb
+C:\Users\Atharva\OneDrive\Documents\Dot-net\Projects\Banking_System\obj\Debug\net9.0\Banking_System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Atharva\OneDrive\Documents\Dot-net\Projects\Banking_System\obj\Debug\net9.0\Banking_System.AssemblyInfoInputs.cache
+C:\Users\Atharva\OneDrive\Documents\Dot-net\Projects\Banking_System\obj\Debug\net9.0\Banking_System.AssemblyInfo.cs
+C:\Users\Atharva\OneDrive\Documents\Dot-net\Projects\Banking_System\obj\Debug\net9.0\Banking_System.csproj.CoreCompileInputs.cache
+C:\Users\Atharva\OneDrive\Documents\Dot-net\Projects\Banking_System\obj\Debug\net9.0\Banking_System.dll
+C:\Users\Atharva\OneDrive\Documents\Dot-net\Projects\Banking_System\obj\Debug\net9.0\refint\Banking_System.dll
+C:\Users\Atharva\OneDrive\Documents\Dot-net\Projects\Banking_System\obj\Debug\net9.0\Banking_System.pdb
+C:\Users\Atharva\OneDrive\Documents\Dot-net\Projects\Banking_System\obj\Debug\net9.0\Banking_System.genruntimeconfig.cache
+C:\Users\Atharva\OneDrive\Documents\Dot-net\Projects\Banking_System\obj\Debug\net9.0\ref\Banking_System.dll

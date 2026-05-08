@@ -1,0 +1,127 @@
+namespace Banking_System
+{
+    public class AccountHolder
+    {
+        public int AccountNo { get; set; }
+        public string HolderName { get; set; }
+        public decimal Balance { get; set; }
+        public static int accountCount = 100;
+
+        public void Deposit(decimal amount)
+        {
+            if (amount > 0)
+            {
+                Balance += amount;
+                Console.WriteLine($"Amount deposited successfully. New Balance: {Balance}");
+            }
+            else
+            {
+                Console.WriteLine("Please enter a valid amount!");
+            }
+        }
+
+        public void Withdraw(decimal amount)
+        {
+            if (amount <= Balance)
+            {
+                Balance -= amount;
+                Console.WriteLine($"Money withdrawn successfully. New Balance: {Balance}");
+            }
+            else
+            {
+                Console.WriteLine("Insufficient Balance");
+            }
+        }
+    }
+
+    public class AccountOperations : AccountHolder
+    {
+        public static void CreateAccount(List<AccountHolder> accounts)
+        {
+            Console.Write("Enter Name: ");
+            string name = Console.ReadLine();
+
+            accounts.Add(new AccountHolder { AccountNo = accountCount, HolderName = name, Balance = 0 });
+            Console.WriteLine($"Account created successfully.\nYour account no: {accountCount}, you can login\n");
+            accountCount++;
+        }
+
+        public static void Login(List<AccountHolder> accounts)
+        {
+            Console.Write("Enter account no: ");
+            int accNo = Convert.ToInt32(Console.ReadLine());
+            var account = accounts.FirstOrDefault(n => n.AccountNo == accNo);
+
+            if (account != null)
+            {
+                Console.WriteLine($"Account no: {account.AccountNo}\nName: {account.HolderName}\nBalance: {account.Balance}");
+                Console.WriteLine("Login successful!\n");
+                int choice;
+                do
+                {
+                    Console.WriteLine($"\nHello {account.HolderName},\nServices:\n1. Deposit\t2. Withdraw\t 3. Check Balance.\t4. Logout");
+                    choice = Convert.ToInt32(Console.ReadLine());
+                    switch (choice)
+                    {
+                        case 1:
+                            Console.Write("Enter amount to be deposited: ");
+                            decimal amount = Convert.ToDecimal(Console.ReadLine());
+                            account.Deposit(amount);
+                            continue;
+
+                        case 2:
+                            Console.Write("Enter amount to withdraw: ");
+                            decimal amt = Convert.ToDecimal(Console.ReadLine());
+                            account.Withdraw(amt);
+                            continue;
+
+                        case 3:
+                            Console.WriteLine($"Balance: {account.Balance}");
+                            continue;
+
+                        case 4:
+                            Console.WriteLine("Logout successful!");
+                            break;
+                    }
+                } while (choice != 4);
+            }
+            else
+            {
+                Console.WriteLine("Account not found!\n");
+                return;
+            }
+        }
+    }
+
+    class Program
+    {
+        static void Main()
+        {
+            List<AccountHolder> accounts = new List<AccountHolder>();
+            Console.WriteLine("Welcome to HDFC Bank:");
+            int choice;
+            do
+            {
+                Console.WriteLine("Press:\n1. To create Account\t2. To login\t3. To exit!");
+                choice = Convert.ToInt32(Console.ReadLine());
+
+                switch (choice)
+                {
+                    case 1:
+                        AccountOperations.CreateAccount(accounts);
+                        continue;
+
+                    case 2:
+                        AccountOperations.Login(accounts);
+                        continue;
+
+                    case 3:
+                        Console.WriteLine("Exiting...");
+                        break;
+
+                    default: Console.WriteLine("Enter a valid choice"); continue;
+                }
+            } while (choice != 3);
+        }
+    }
+}

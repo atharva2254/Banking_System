@@ -1,0 +1,92 @@
+{
+  "Accounts": [
+    {
+      "AccountNo": 1001,
+      "HolderName": "Atharva Lohar",
+      "PIN": "2254",
+      "Balance": 97700,
+      "Transactions": [
+        {
+          "Type": "Deposit",
+          "Amount": 50000,
+          "BalanceAfter": 50000,
+          "Date": "2026-05-01T19:27:39.8071121+05:30",
+          "Note": ""
+        },
+        {
+          "Type": "Transfer",
+          "Amount": 50000,
+          "BalanceAfter": 100000,
+          "Date": "2026-05-01T19:29:04.9011266+05:30",
+          "Note": "From account #1002 (Samiksha)"
+        },
+        {
+          "Type": "Withdrawal",
+          "Amount": 2300,
+          "BalanceAfter": 97700,
+          "Date": "2026-05-01T19:49:23.1590215+05:30",
+          "Note": ""
+        }
+      ]
+    },
+    {
+      "AccountNo": 1002,
+      "HolderName": "Samiksha Gokhe",
+      "PIN": "1723",
+      "Balance": 26500,
+      "Transactions": [
+        {
+          "Type": "Deposit",
+          "Amount": 60000,
+          "BalanceAfter": 60000,
+          "Date": "2026-05-01T19:28:50.5710564+05:30",
+          "Note": ""
+        },
+        {
+          "Type": "Transfer",
+          "Amount": 50000,
+          "BalanceAfter": 10000,
+          "Date": "2026-05-01T19:29:04.9011225+05:30",
+          "Note": "To account #1001 (Atharva Lohar)"
+        },
+        {
+          "Type": "Deposit",
+          "Amount": 25000,
+          "BalanceAfter": 35000,
+          "Date": "2026-05-02T10:50:56.3513583+05:30",
+          "Note": ""
+        },
+        {
+          "Type": "Transfer",
+          "Amount": 3500,
+          "BalanceAfter": 31500,
+          "Date": "2026-05-02T10:51:13.2970736+05:30",
+          "Note": "To account #1003 (Amit Kumar)"
+        },
+        {
+          "Type": "Withdrawal",
+          "Amount": 5000,
+          "BalanceAfter": 26500,
+          "Date": "2026-05-02T10:51:32.0011873+05:30",
+          "Note": ""
+        }
+      ]
+    },
+    {
+      "AccountNo": 1003,
+      "HolderName": "Amit Kumar",
+      "PIN": "0000",
+      "Balance": 3500,
+      "Transactions": [
+        {
+          "Type": "Transfer",
+          "Amount": 3500,
+          "BalanceAfter": 3500,
+          "Date": "2026-05-02T10:51:13.2970783+05:30",
+          "Note": "From account #1002 (Samiksha Gokhe)"
+        }
+      ]
+    }
+  ],
+  "NextAccountNo": 1004
+}
